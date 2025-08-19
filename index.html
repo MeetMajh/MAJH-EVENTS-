@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MAJH EVENTS - eSports Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-primary': '#6A0DAD', // A vibrant purple
+            'brand-secondary': '#8A2BE2', // Lighter purple
+            'brand-accent': '#00F5FF', // Neon cyan/blue accent
+            'neutral-900': '#121212', // Main dark background
+            'neutral-800': '#1E1E1E', // Slightly lighter dark for surfaces
+            'neutral-700': '#2A2A2A', // Cards and sidebars
+            'neutral-600': '#383838', // Borders and dividers
+            'neutral-300': '#D1D5DB', // Text light
+            'neutral-400': '#9CA3AF', // Text muted
+          },
+          fontFamily: {
+            'sans': ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.12.0",
+    "recharts": "https://esm.sh/recharts@^3.1.2",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.7.1"
+  }
+}
+</script>
+</head>
+<body class="bg-neutral-900 text-neutral-300 font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

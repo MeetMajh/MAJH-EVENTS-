@@ -1,0 +1,8 @@
+{
+  "name": "MAJH EVENTS - eSports Hub",
+  "description": "A full-service eSports application for MAJH EVENTS, featuring tournament management, a gaming cafe POS and inventory system, project management tools, and AI-powered brand customization for users.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
